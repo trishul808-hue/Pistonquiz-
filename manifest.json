@@ -1,0 +1,15 @@
+{
+  "name": "Autoverse Quiz",
+  "short_name": "Autoverse",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#071018",
+  "theme_color": "#d08b2a",
+  "icons": [
+    {
+      "src": "logo.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}

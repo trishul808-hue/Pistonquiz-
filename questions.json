@@ -1,0 +1,833 @@
+{
+  "categories": [
+    {
+      "id": "cars",
+      "title": "Cars",
+      "emoji": "\ud83d\ude98",
+      "questions": [
+        {
+          "q": "Which company was the world's top-selling automaker by vehicles sold in 2023?",
+          "options": [
+            "Volkswagen",
+            "Toyota",
+            "Tesla",
+            "Ford"
+          ],
+          "a": 1
+        },
+        {
+          "q": "What does 'EV' stand for in the auto industry?",
+          "options": [
+            "Extra Vehicle",
+            "Electric Vehicle",
+            "Engine Valve",
+            "Efficient Vehicle"
+          ],
+          "a": 1
+        },
+        {
+          "q": "Which car component converts mechanical energy into electrical for the battery in hybrids?",
+          "options": [
+            "Alternator",
+            "Turbocharger",
+            "Supercharger",
+            "Catalytic converter"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What is torque measured in (commonly) for cars?",
+          "options": [
+            "Liters",
+            "Newton-meters (Nm)",
+            "PSI",
+            "Watts"
+          ],
+          "a": 1
+        },
+        {
+          "q": "Which manufacturer is known for the Model S and Model 3 electric cars?",
+          "options": [
+            "BYD",
+            "Tesla",
+            "Toyota",
+            "BMW"
+          ],
+          "a": 1
+        },
+        {
+          "q": "What does ABS stand for in vehicle safety systems?",
+          "options": [
+            "Automatic Braking System",
+            "Anti-lock Braking System",
+            "Air Bag System",
+            "Automated Balance System"
+          ],
+          "a": 1
+        },
+        {
+          "q": "What technology helps reduce tailpipe emissions by storing and reusing energy during braking?",
+          "options": [
+            "Catalytic conversion",
+            "Regenerative braking",
+            "Turbocharging",
+            "Direct injection"
+          ],
+          "a": 1
+        },
+        {
+          "q": "What is a turbocharger primarily used for?",
+          "options": [
+            "Increase engine displacement",
+            "Inject fuel",
+            "Increase air intake pressure for more power",
+            "Cool the engine"
+          ],
+          "a": 2
+        },
+        {
+          "q": "Which fuel is used by typical gasoline cars?",
+          "options": [
+            "Diesel",
+            "Petrol (Gasoline)",
+            "Kerosene",
+            "Jet-A1"
+          ],
+          "a": 1
+        },
+        {
+          "q": "What does 'hybrid' typically refer to in cars?",
+          "options": [
+            "Petrol + diesel engine",
+            "Two-brand collaboration",
+            "Internal combustion + electric drive",
+            "Front + rear-wheel drive"
+          ],
+          "a": 2
+        },
+        {
+          "q": "What is the primary purpose of an airbag?",
+          "options": [
+            "Improve fuel efficiency",
+            "Protect occupants in a crash",
+            "Noise reduction",
+            "Improve steering"
+          ],
+          "a": 1
+        },
+        {
+          "q": "Which country is Toyota headquartered in?",
+          "options": [
+            "South Korea",
+            "Japan",
+            "Germany",
+            "USA"
+          ],
+          "a": 1
+        },
+        {
+          "q": "What is 'horsepower' a measure of?",
+          "options": [
+            "Volume of engine",
+            "Fuel efficiency",
+            "Power output",
+            "Weight"
+          ],
+          "a": 2
+        },
+        {
+          "q": "What type of drivetrain sends power to all four wheels?",
+          "options": [
+            "RWD",
+            "FWD",
+            "AWD/4WD",
+            "CVT"
+          ],
+          "options_extra": null,
+          "a": 2
+        },
+        {
+          "q": "Which automaker rapidly expanded global EV shipments and built its own shipping fleet (news 2024\u20132025)?",
+          "options": [
+            "Ford",
+            "BYD",
+            "Renault",
+            "Fiat"
+          ],
+          "a": 1
+        },
+        {
+          "q": "What is the main advantage of direct fuel injection?",
+          "options": [
+            "Simpler engine design",
+            "Improved fuel atomization and efficiency",
+            "No maintenance needed",
+            "Reduces tire wear"
+          ],
+          "a": 1
+        },
+        {
+          "q": "What metric commonly indicates a car\u2019s market value on stock exchanges?",
+          "options": [
+            "Number of dealers",
+            "Market capitalization",
+            "Curb weight",
+            "Tire diameter"
+          ],
+          "a": 1
+        },
+        {
+          "q": "What does 'PHEV' mean?",
+          "options": [
+            "Performance Hybrid Extreme Vehicle",
+            "Plug-in Hybrid Electric Vehicle",
+            "Premium High-end Vehicle",
+            "Projected Hybrid Emissions Value"
+          ],
+          "a": 1
+        },
+        {
+          "q": "Which safety test organization is known globally for crash-test ratings?",
+          "options": [
+            "IIHS / Euro NCAP / NHTSA",
+            "WHO",
+            "F1",
+            "IEEE"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What vehicle type typically has the highest center of gravity and may roll over more easily?",
+          "options": [
+            "Sedan",
+            "SUV",
+            "Sports car",
+            "Motorbike"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "planes",
+      "title": "Planes",
+      "emoji": "\u2708\ufe0f",
+      "questions": [
+        {
+          "q": "What type of engine do most modern commercial airliners use?",
+          "options": [
+            "Piston engine",
+            "Turbofan",
+            "Turbojet",
+            "Turboprop"
+          ],
+          "a": 1
+        },
+        {
+          "q": "Which company is one of the largest turbofan manufacturers?",
+          "options": [
+            "General Electric",
+            "Honda",
+            "Harley-Davidson",
+            "Suzuki"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What is the primary purpose of a turbofan bypass fan?",
+          "options": [
+            "Reduce drag",
+            "Provide extra lift",
+            "Increase efficiency and reduce noise",
+            "Cool the cabin"
+          ],
+          "a": 2
+        },
+        {
+          "q": "Which instrument helps pilots maintain altitude?",
+          "options": [
+            "Altimeter",
+            "Airspeed indicator",
+            "Compass",
+            "Tachometer"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What does 'ATC' stand for in aviation?",
+          "options": [
+            "Aircraft Traffic Control",
+            "Air Traffic Control",
+            "Airline Transport Company",
+            "Automatic Thrust Control"
+          ],
+          "a": 1
+        },
+        {
+          "q": "Which aircraft component produces lift?",
+          "options": [
+            "Wings",
+            "Fuselage",
+            "Tailwheel",
+            "Rudder"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What fuel do most jet airliners use?",
+          "options": [
+            "AvGas",
+            "Jet-A or Jet-A1 kerosene",
+            "Diesel",
+            "Petrol"
+          ],
+          "a": 1
+        },
+        {
+          "q": "Which airline metric often indicates profitability and load efficiency?",
+          "options": [
+            "Passenger Load Factor",
+            "Aisle Width",
+            "Wing Span",
+            "Seat Pitch"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What do IATA and ICAO relate to?",
+          "options": [
+            "Automobile safety",
+            "Aviation organizations and codes",
+            "Railway standards",
+            "Maritime zones"
+          ],
+          "a": 1
+        },
+        {
+          "q": "What is a black box in aircraft?",
+          "options": [
+            "Cockpit audio recorder only",
+            "Flight data and cockpit voice recorder",
+            "A navigation computer",
+            "The avionics bay"
+          ],
+          "a": 1
+        },
+        {
+          "q": "What type of aircraft uses propellers driven by turbine engines in many regional planes?",
+          "options": [
+            "Piston-prop",
+            "Turboprop",
+            "Turbojet",
+            "Ramjet"
+          ],
+          "a": 1
+        },
+        {
+          "q": "Which control surface steers an aircraft left and right?",
+          "options": [
+            "Elevator",
+            "Aileron",
+            "Rudder",
+            "Flap"
+          ],
+          "a": 2
+        },
+        {
+          "q": "Which technology has helped airlines improve fuel efficiency and reduce emissions in recent years?",
+          "options": [
+            "Composite airframes",
+            "Mechanical carburetors",
+            "Wooden propellers",
+            "Leaded fuel"
+          ],
+          "a": 0
+        },
+        {
+          "q": "Which company makes the popular A320 family of airliners?",
+          "options": [
+            "Boeing",
+            "Airbus",
+            "Embraer",
+            "Bombardier"
+          ],
+          "a": 1
+        },
+        {
+          "q": "What is ETOPS a certification for?",
+          "options": [
+            "Extended-range Twin-engine Operational Performance Standards for twinjets",
+            "Engine thrust performance",
+            "Emergency training operations",
+            "Electronic tracking of plane slots"
+          ],
+          "a": 0
+        },
+        {
+          "q": "Which flight phase uses the most fuel per minute?",
+          "options": [
+            "Cruise",
+            "Takeoff/climb",
+            "Taxiing",
+            "Landing"
+          ],
+          "a": 1
+        },
+        {
+          "q": "What navigation system replaced many traditional radio beacons?",
+          "options": [
+            "GPS/Global Navigation Satellite Systems",
+            "Semaphore",
+            "Carrier pigeons",
+            "Paper maps"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What does 'flaps' do during takeoff/landing?",
+          "options": [
+            "Reduce lift",
+            "Increase lift at lower speeds",
+            "Increase engine power",
+            "Adjust cabin pressure"
+          ],
+          "a": 1
+        },
+        {
+          "q": "Which is a major recent trend affecting airline business models?",
+          "options": [
+            "Increased focus on ancillary revenue and low-cost carriers",
+            "Replacing pilots with robots",
+            "Using leaded aviation fuel",
+            "Removing in-flight entertainment"
+          ],
+          "a": 0
+        },
+        {
+          "q": "Which safety body certifies airworthiness of commercial aircraft in the U.S.?",
+          "options": [
+            "FAA",
+            "ISO",
+            "WHO",
+            "IMO"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "bikes",
+      "title": "Bikes",
+      "emoji": "\ud83c\udfcd\ufe0f",
+      "questions": [
+        {
+          "q": "Which motorcycle model type is optimized for high speed and cornering on paved roads?",
+          "options": [
+            "Cruiser",
+            "Sportbike",
+            "Tourer",
+            "Dirt bike"
+          ],
+          "a": 1
+        },
+        {
+          "q": "Which motorcycle manufacturer produces the Panigale V4 series?",
+          "options": [
+            "Yamaha",
+            "Ducati",
+            "Kawasaki",
+            "Harley-Davidson"
+          ],
+          "a": 1
+        },
+        {
+          "q": "What does 'cc' refer to in motorcycle specs?",
+          "options": [
+            "Cubic capacity (engine displacement)",
+            "Cooling capacity",
+            "Clutch count",
+            "Cylinder count"
+          ],
+          "a": 0
+        },
+        {
+          "q": "Which system improves braking by preventing wheel lock-up?",
+          "options": [
+            "TC",
+            "ABS",
+            "ECU",
+            "EFI"
+          ],
+          "a": 1
+        },
+        {
+          "q": "What is a common drivetrain type on motorcycles?",
+          "options": [
+            "Belt drive",
+            "Shaft drive",
+            "Chain drive",
+            "All of the above"
+          ],
+          "a": 3
+        },
+        {
+          "q": "Which motorcycle brand is known for the Ninja series?",
+          "options": [
+            "Honda",
+            "Kawasaki",
+            "Ducati",
+            "Triumph"
+          ],
+          "a": 1
+        },
+        {
+          "q": "What is a typical benefit of a turbocharger on motorcycles?",
+          "options": [
+            "Lighter weight",
+            "Increased power by forcing more air into the engine",
+            "Better fuel economy always",
+            "Lower maintenance"
+          ],
+          "a": 1
+        },
+        {
+          "q": "Which safety gear is most important to wear?",
+          "options": [
+            "Sunglasses",
+            "Helmet",
+            "Dress shoes",
+            "Baseball cap"
+          ],
+          "a": 1
+        },
+        {
+          "q": "Which layout is commonly used in high-performance superbikes (engine shape)?",
+          "options": [
+            "Inline-four",
+            "Boxer twin",
+            "Single-cylinder",
+            "Opposed V8"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What does 'ABS' do for a motorcycle rider?",
+          "options": [
+            "Adds acceleration boost",
+            "Prevents wheel lock during braking",
+            "Improves top speed",
+            "Changes fuel type"
+          ],
+          "a": 1
+        },
+        {
+          "q": "Which motorcycle type is best for long-distance comfort?",
+          "options": [
+            "Sportbike",
+            "Touring bike",
+            "Motocross bike",
+            "Supermoto"
+          ],
+          "a": 1
+        },
+        {
+          "q": "Which metric indicates engine power?",
+          "options": [
+            "RPM",
+            "Horsepower (HP)",
+            "Tire pressure",
+            "Seat height"
+          ],
+          "a": 1
+        },
+        {
+          "q": "What fuel is used by most motorcycles?",
+          "options": [
+            "Diesel",
+            "Petrol (Gasoline)",
+            "Electric charge",
+            "Kerosene"
+          ],
+          "a": 1
+        },
+        {
+          "q": "Which modern motorcycle technology optimizes fuel delivery electronically?",
+          "options": [
+            "Carburetor",
+            "EFI (Electronic Fuel Injection)",
+            "Mechanical pump",
+            "Float valve"
+          ],
+          "a": 1
+        },
+        {
+          "q": "Which part connects the rider to the bike and affects comfort?",
+          "options": [
+            "Handlebar grips",
+            "Seat",
+            "Tire tread",
+            "Spark plug"
+          ],
+          "a": 1
+        },
+        {
+          "q": "Which motorcycle maker famously builds large V-twin cruisers?",
+          "options": [
+            "Harley-Davidson",
+            "KTM",
+            "BMW",
+            "Aprilia"
+          ],
+          "a": 0
+        },
+        {
+          "q": "Which cooling methods are common for engines?",
+          "options": [
+            "Air-cooled and liquid-cooled",
+            "Solar-cooled",
+            "Cryogenic-cooled",
+            "Magnetic-cooled"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What is countersteering used for?",
+          "options": [
+            "Slowing down quickly",
+            "Initiating a turn at speed",
+            "Starting the engine",
+            "Shifting gears"
+          ],
+          "a": 1
+        },
+        {
+          "q": "Which motorcycle segment focuses on off-road performance?",
+          "options": [
+            "Touring",
+            "Cruiser",
+            "Motocross/Dirt bike",
+            "Sportbike"
+          ],
+          "a": 2
+        },
+        {
+          "q": "Which recent trend is growing in two-wheelers?",
+          "options": [
+            "Electrification (electric motorcycles and scooters)",
+            "Only bigger engines",
+            "Removal of brakes",
+            "Use of diesel engines"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "trains",
+      "title": "Trains",
+      "emoji": "\ud83d\ude86",
+      "questions": [
+        {
+          "q": "What technology allows maglev trains to float above tracks?",
+          "options": [
+            "Hydraulics",
+            "Magnetic levitation using magnets/electromagnets",
+            "Compressed air",
+            "Tire inflation"
+          ],
+          "a": 1
+        },
+        {
+          "q": "Which is a common locomotive propulsion type?",
+          "options": [
+            "Diesel-electric",
+            "Jet propulsion",
+            "Piston-prop",
+            "Sail"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What does 'EMU' stand for in rail transport?",
+          "options": [
+            "Electric Multiple Unit",
+            "Engine Maintenance Unit",
+            "Enhanced Metro Usage",
+            "Emergency Monitoring Unit"
+          ],
+          "a": 0
+        },
+        {
+          "q": "Which country operates the famous high-speed Shinkansen network?",
+          "options": [
+            "USA",
+            "Japan",
+            "Brazil",
+            "India"
+          ],
+          "a": 1
+        },
+        {
+          "q": "What is the purpose of a traction motor on a train?",
+          "options": [
+            "Generate electricity for lighting",
+            "Turn the wheels using electrical power",
+            "Heat the passenger compartments",
+            "Sound the horn"
+          ],
+          "a": 1
+        },
+        {
+          "q": "Which train type is known for very high speeds using magnetic levitation?",
+          "options": [
+            "Monorail",
+            "Maglev",
+            "Freight train",
+            "Tram"
+          ],
+          "a": 1
+        },
+        {
+          "q": "What does 'gauge' refer to in railways?",
+          "options": [
+            "Number of carriages",
+            "Distance between rails",
+            "Train speed",
+            "Engine size"
+          ],
+          "a": 1
+        },
+        {
+          "q": "Which energy source powers most mainline electric trains?",
+          "options": [
+            "Battery only",
+            "Overhead electric supply or third rail",
+            "Diesel fuel exclusively",
+            "Solar panels on roofs"
+          ],
+          "a": 1
+        },
+        {
+          "q": "Which company manages most UK national rail infrastructure (historical)?",
+          "options": [
+            "Network Rail",
+            "Amtrak",
+            "SNCF",
+            "JR East"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What is 'tractive effort'?",
+          "options": [
+            "The engine displacement",
+            "Force a locomotive exerts to move a train",
+            "Number of passengers",
+            "Type of coupling"
+          ],
+          "a": 1
+        },
+        {
+          "q": "Which system helps high-speed trains maintain stability and reduce sway?",
+          "options": [
+            "Active suspension and aerodynamics",
+            "Extra-wide wheels",
+            "Paper timetables",
+            "Manual brakes"
+          ],
+          "a": 0
+        },
+        {
+          "q": "Which freight train advantage makes rail efficient for heavy goods?",
+          "options": [
+            "High fuel per ton-mile efficiency and large payload",
+            "Can fly",
+            "Requires less track",
+            "Very slow"
+          ],
+          "a": 0
+        },
+        {
+          "q": "Which rail technology is common in urban metros?",
+          "options": [
+            "Steam engines",
+            "Electric multiple units (EMUs) and third-rail or overhead supply",
+            "Horse-drawn carriages",
+            "Nuclear-powered locomotives"
+          ],
+          "a": 1
+        },
+        {
+          "q": "What is 'catenary' in railway terms?",
+          "options": [
+            "Overhead contact wire system supplying power",
+            "Type of bogie",
+            "Station platform design",
+            "Ticketing system"
+          ],
+          "a": 0
+        },
+        {
+          "q": "Which safety system enforces speed limits and signals automatically on many lines?",
+          "options": [
+            "Automatic Train Protection (ATP) / Positive Train Control (PTC)",
+            "Cruise control",
+            "Lane assist",
+            "Autopilot"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What recent rail trend is prominent for reducing emissions?",
+          "options": [
+            "Electrification of lines and hydrogen/battery trains",
+            "Replacing rails with roads",
+            "Using coal",
+            "Removing signals"
+          ],
+          "a": 0
+        },
+        {
+          "q": "Which country developed one of the earliest commercial maglev lines?",
+          "options": [
+            "Germany",
+            "Antarctica",
+            "Peru",
+            "Kenya"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What component transfers power from the engine/generator to train wheels?",
+          "options": [
+            "Traction motor",
+            "Compressor",
+            "Pantograph",
+            "Coupler"
+          ],
+          "a": 0
+        },
+        {
+          "q": "Which train classification carries passengers within a city area?",
+          "options": [
+            "Intercity express",
+            "Metro/Suburban commuter",
+            "Freight only",
+            "High-speed long-distance only"
+          ],
+          "a": 1
+        },
+        {
+          "q": "Which factor is a key indicator of a railway company's market performance?",
+          "options": [
+            "Passenger-kilometres and freight-tonne-kilometres and revenue",
+            "Number of stations only",
+            "Age of trains",
+            "Color of trains"
+          ],
+          "a": 0
+        }
+      ]
+    }
+  ]
+}
